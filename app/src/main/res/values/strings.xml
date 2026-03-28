@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">TRB Hub</string>
+
+    <string name="official_label">OFFICIAL APPLICATION</string>
+    <string name="app_title">Pendaftaran Ujian TRB</string>
+    <string name="campus_name">Politeknik Maritim AMI Makassar</string>
+    <string name="app_version">v1.0.0</string>
+
+    <string name="desc_logo">Logo Politeknik Maritim AMI Makassar</string>
+</resources>
